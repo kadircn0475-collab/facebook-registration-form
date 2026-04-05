@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+*/tekrar yükleme için 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Kayıt Formu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+ 
+    <form id="form" method="post">
+        <div class="main-container">
+            <img class="meta-logo"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Meta_Platforms_Inc._logo.svg/1280px-Meta_Platforms_Inc._logo.svg.png"
+                alt="Meta Logo">
+
+            <h1 class="main-title">Facebook'u kullanmaya başla</h1>
+            <p class="subtitle">Arkadaşlarınla, ailenle ve ilgi alanlarını paylaşan topluluklarla bağlantı kurmak için
+                bir hesap oluştur.</p>
+
+
+            <label class="inputlabel">Ad</label>
+            <div class="flex-row">
+                <input name="inputName" id="inputName" type="text" placeholder="Ad">
+                <input name="inputSurname" id="inputSurname" type="text" placeholder="Soyad">
+            </div>
+
+            <label class="input-label">Doğum Günü <span class="help-icon">?</span></label>
+
+            <select name="selectDaye" id="selectDaye">
+                <option>Gün</option>
+
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+                <option value="13">13</option>
+                <option value="14">14</option>
+                <option value="15">15</option>
+                <option value="16">16</option>
+                <option value="17">17</option>
+                <option value="18">18</option>
+                <option value="19">19</option>
+                <option value="20">20</option>
+                <option value="21">21</option>
+                <option value="22">22</option>
+                <option value="23">23</option>
+                <option value="24">24</option>
+                <option value="25">25</option>
+                <option value="26">26</option>
+                <option value="27">27</option>
+                <option value="28">28</option>
+                <option value="29">29</option>
+                <option value="30">30</option>
+
+            </select>
+            <select name="selectMounth" id="selectMounth">
+                <option>Ay</option>
+                <option value="1">ocak</option>
+                <option value="2">şubat</option>
+                <option value="3">mart</option>
+                <option value="4">nisan</option>
+                <option value="5">mayıs</option>
+                <option value="6">haziran</option>
+                <option value="7">temmuz</option>
+                <option value="8">ağustos</option>
+                <option value="9">eylül</option>
+                <option value="10">ekim</option>
+                <option value="11">kasım</option>
+                <option value="12">aralık</option>
+
+            </select>
+            <select name="selectYear" id="selectYear">
+                <option>Yıl</option>
+                <option value="2015">2015</option>
+                <option value="2014">2014</option>
+                <option value="2013">2013</option>
+                <option value="2012">2012</option>
+                <option value="2011">2011</option>
+                <option value="2010">2010</option>
+                <option value="2009">2009</option>
+                <option value="2008">2008</option>
+                <option value="2007">2007</option>
+                <option value="2006">2006</option>
+                <option value="2005">2005</option>
+                <option value="2004">2004</option>
+                <option value="2003">2003</option>
+                <option value="2002">2002</option>
+                <option value="2001">2001</option>
+                <option value="2000">2000</option>
+                <option value="1999">1999</option>
+            </select>
+
+            <label class="input-label">Cinsiyet </label>
+            <select name="selectGender" id="selectGender" class="full-width">
+                <option>Cinsiyetini seç</option>
+                <option>Kadın</option>
+                <option>Erkek</option>
+                <option>Özel</option>
+            </select>
+
+
+            <div class="input-mesage">
+                <label class="input-label">Cep telefonu numarası veya e-posta</label>
+                <input name="inputPhone" id="inputPhone" type="text" class="full-width" placeholder="Cep telefonu numarası veya e-posta">
+                <span id="errorMesage" style="color: red; display: none;">11 haneli telefon numarınızı giriniz harf kullanılımaz.</span>
+                <p class="info-text">Bizden bildirim alabilirsin. <a href="#">İletişim bilgilerini neden istediğimizi
+                        öğren</a></p>
+            </div>
+
+            <label class="input-label">Şifre</label>
+            <input name="inputPasword" id="inputPasword" type="password" class="full-width error-input" placeholder="Şifre">
+
+            <div class="legal-box">
+                <p>Hizmetimizi kullanan kişiler senin iletişim bilgilerini Facebook'a yüklemiş olabilir. <a
+                        href="#">Daha fazla bilgi al.</a></p>
+                <p>Gönder'e dokunarak, bir hesap oluşturmayı ve Facebook'un <a href="#">Koşullarını</a>, <a
+                        href="#">Gizlilik İlkesini</a> ve <a href="#">Çerezler İlkesini</a> kabul etmiş olursun.</p>
+                <p><a href="#">Gizlilik İlkesi</a>, hesap oluşturduğunda topladığımız bilgileri nasıl
+                    kullanabileceğimizi açıklar...</p>
+            </div>
+
+            <button name="btnSubmit" id="btnSubmit" type="submit" class="btn-primary">Gönder</button>
+            <button name="btnTwo" id="btnTwo" type="button" class="btn-secondary">Zaten bir hesabım var</button>
+    </form>
+    </div>
+    </form>
+    <script src="script.js"></script>
+</body>
+
+</html>

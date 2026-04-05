@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+.main-container {
+    background-color: #fff;
+    width: 100%;
+    max-width: 432px;
+    padding: 16px;
+   
+}
+
+
+.meta-logo {
+    width: 60px;
+    display: block;
+    margin: 0 auto 12px;
+}
+
+.main-title {
+    font-size: 24px;
+    color: #1c1e21;
+    text-align:left;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 15px;
+    color: #606770;
+    text-align:left;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+
+.input-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1c1e21;
+    margin: 14px 0 6px;
+}
+
+.help-icon {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background: #606770;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 11px;
+    text-align: center;
+    line-height: 16px;
+    cursor: pointer;
+    margin-left: 4px;
+}
+
+input, select {
+    background-color: #fff;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    padding: 11px;
+    font-size: 15px;
+    color: #1c1e21;
+    outline: none;
+}
+
+.full-width {
+    width: 100%;
+}
+
+
+.flex-row {
+    display: flex;
+    gap: 12px;
+}
+
+.flex-row input, .flex-row select {
+    flex: 1; 
+    
+}
+
+input:focus, select:focus {
+    border-color: #1877f2; 
+    
+}
+
+.error-input {
+    border: 1px solid #fa3e3e;
+}
+
+p {
+    font-size: 11px;
+    color: #777;
+    line-height: 15px;
+    margin: 10px 0;
+}
+
+a {
+    color: #385898;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.info-text {
+    margin-top: 8px;
+}
+
+
+button {
+    width: 100%;
+    padding: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    border: none;
+}
+
+.btn-primary {
+    background-color: #0866ff;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #0055e5;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 1px solid #dddfe2;
+    color: #1c1e21;
+    font-size: 15px;
+}
